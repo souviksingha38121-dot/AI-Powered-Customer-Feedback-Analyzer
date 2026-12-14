@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.35
+tensorflow>=2.15   # Keras ANN (src/train_ann.py). The app falls back to the scikit-learn MLP if TensorFlow is missing.
+jupyter>=1.0
